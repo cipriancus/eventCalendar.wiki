@@ -11,4 +11,4 @@ Pentru a crea un eveniment, utilizatorul Ã®l poate configura singur, dar poate È
 ***
 **Aici vom posta pe parcurs contributia fiecaruia la proiect. Daca aveti ceva de postat pe pagina, contactati un membru al echipei de organizare.**
 
-Aveti [aici](https://github.com/cipriancus/eventCalendar/wiki/Principal) un wiki cu descrieri al progresului facut de module.
+Aveti [aici](https://github.com/cipriancus/eventCalendar/wiki/Principal) progresul zilnic facut de module.
