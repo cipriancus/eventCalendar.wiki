@@ -12,6 +12,7 @@
 * 	Lavinia-Maria Tiba
 
 **Fișa Cerintelor:**   http://students.info.uaic.ro/~georgiana.trofin/organizare.html
+
 **Diagrame:**
 
 ***
@@ -28,6 +29,7 @@
 * 	Andrei-Paul Măgureanu
 
 **Fișa Cerintelor:**    http://students.info.uaic.ro/~georgiana.trofin/gui.html
+
 **Diagrame:**
 *** 
 
@@ -44,6 +46,7 @@
 * 	Teofil-Cosmin Ursan
 
 **Fișa Cerintelor:**   http://students.info.uaic.ro/~georgiana.trofin/detection.html
+
 **Diagrame:**
 
 ***
