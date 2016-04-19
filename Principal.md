@@ -41,7 +41,7 @@ Fișa Cerintelor : http://students.info.uaic.ro/~georgiana.trofin/detection.html
 
 ***
 
-## Modulul Detection . Echipa
+## Modulul Testare . Echipa
 
 * 	**Mihai Corciu**
 * 	**Cosmin-Andrei Cotoc**
