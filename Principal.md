@@ -11,7 +11,7 @@
 * 	Georgiana –Elena Trofin
 * 	Lavinia-Maria Tiba
 
-**Fișa Cerintelor:**   http://students.info.uaic.ro/~georgiana.trofin/organizare.html
+**[Fișa Cerințelor](http://students.info.uaic.ro/~georgiana.trofin/organizare.html)**
 
 **Diagrame:** 
 
@@ -19,7 +19,7 @@
 
 ***
 
-## Modulul GUI . 
+## Modulul GUI 
 
 **Echipa:**
 
@@ -30,7 +30,7 @@
 * 	Ilie-Andrei Grosu
 * 	Andrei-Paul Măgureanu
 
-**Fișa Cerintelor:**    http://students.info.uaic.ro/~georgiana.trofin/gui.html
+**[Fișa Cerințelor](http://students.info.uaic.ro/~georgiana.trofin/gui.html)**
 
 **Diagrame:** 
 
@@ -40,7 +40,7 @@
 
 *** 
 
-## Modulul Detection . 
+## Modulul Detection 
 
 **Echipa:**
 
@@ -52,7 +52,7 @@
 * 	Cosmin –Sebastian Popovici
 * 	Teofil-Cosmin Ursan
 
-**Fișa Cerintelor:**   http://students.info.uaic.ro/~georgiana.trofin/detection.html
+**[Fișa Cerințelor](http://students.info.uaic.ro/~georgiana.trofin/detection.html)**
 
 **Diagrame:**
 
@@ -62,13 +62,13 @@
 
 **Implementare:**
 
---Preluare datelor din pdf :
+Preluare datelor din pdf : 
 
---Preluarea mailurilor dupa preferinta utilizatorului:
+[Preluarea mailurilor dupa preferinta utilizatorului](https://github.com/cipriancus/eventCalendar/blob/master/MailFetcher)
 
 ***
 
-## Modulul Testare . 
+## Modulul Testare 
 
 **Echipa:**
 
@@ -79,7 +79,7 @@
 * 	Claudia-Mihaela Căpușneanu
 * 	Antonia-Luciana Bursuc
 
-**Fișa Cerintelor:**   http://students.info.uaic.ro/~georgiana.trofin/testare.html
+**[Fișa Cerințelor](http://students.info.uaic.ro/~georgiana.trofin/testare.html)**
 
 **Texte pentru testare:**
 ***
