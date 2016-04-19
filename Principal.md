@@ -1,55 +1,63 @@
 # EVENT CALENDAR
 
 
-## Modulul Organizare . Echipa
+## Modulul Organizare
 
-* 	**Codrin-Ștefan Onuțu**
-* 	**Loredana-Elena Balan**
+**Echipa:**
+
+* 	_Codrin-Ștefan Onuțu_
+* 	_Loredana-Elena Balan_
 * 	Florina-Cosmina Asofiei
 * 	Georgiana –Elena Trofin
 * 	Lavinia-Maria Tiba
 
-Fișa Cerintelor : http://students.info.uaic.ro/~georgiana.trofin/organizare.html
+**Fișa Cerintelor:**   http://students.info.uaic.ro/~georgiana.trofin/organizare.html
 
 
 ***
 
-## Modulul GUI . Echipa
+## Modulul GUI . 
 
-* 	**Loredana-Elena Balan**
-* 	**Ciprian-Gabriel Cușmuliuc**
+**Echipa:**
+
+* 	_Loredana-Elena Balan_
+* 	_Ciprian-Gabriel Cușmuliuc_
 * 	Ionuț Bejan
 * 	Ionuț-Daniel Predoaia
 * 	Ilie-Andrei Grosu
 * 	Andrei-Paul Măgureanu
 
-Fișa Cerintelor : http://students.info.uaic.ro/~georgiana.trofin/gui.html
+**Fișa Cerintelor:**    http://students.info.uaic.ro/~georgiana.trofin/gui.html
 
 *** 
 
-## Modulul Detection . Echipa
+## Modulul Detection . 
 
-* 	**Codrin-Ștefan Onuțu**
-* 	**Ștefan-Bogdan Cernescu**
+**Echipa:**
+
+* 	_Codrin-Ștefan Onuțu_
+* 	_Ștefan-Bogdan Cernescu_
 * 	Lucian-Gabriel Cadaru
 * 	Gabriel-Angelo Panțiru
 * 	Vlăduț-Cristian Bordeianu
 * 	Cosmin –Sebastian Popovici
 * 	Teofil-Cosmin Ursan
 
-Fișa Cerintelor : http://students.info.uaic.ro/~georgiana.trofin/detection.html
+**Fișa Cerintelor:**   http://students.info.uaic.ro/~georgiana.trofin/detection.html
 
 ***
 
-## Modulul Testare . Echipa
+## Modulul Testare . 
 
-* 	**Mihai Corciu**
-* 	**Cosmin-Andrei Cotoc**
+**Echipa:**
+
+* 	_Mihai Corciu_
+* 	_Cosmin-Andrei Cotoc_
 * 	Andrei Clim
 * 	Andreea Andro
 * 	Claudia-Mihaela Căpușneanu
 * 	Antonia-Luciana Bursuc
 
-Fișa Cerintelor : http://students.info.uaic.ro/~georgiana.trofin/testare.html
+**Fișa Cerintelor:**   http://students.info.uaic.ro/~georgiana.trofin/testare.html
 
 ***
