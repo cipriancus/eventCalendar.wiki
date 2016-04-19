@@ -13,7 +13,9 @@
 
 **Fișa Cerintelor:**   http://students.info.uaic.ro/~georgiana.trofin/organizare.html
 
-**Diagrame:**
+**Diagrame:** 
+
+--Clase:
 
 ***
 
@@ -30,7 +32,12 @@
 
 **Fișa Cerintelor:**    http://students.info.uaic.ro/~georgiana.trofin/gui.html
 
-**Diagrame:**
+**Diagrame:** 
+
+--UseCase:
+
+--Clase:
+
 *** 
 
 ## Modulul Detection . 
@@ -49,6 +56,16 @@
 
 **Diagrame:**
 
+--UseCase:
+
+--Clase:
+
+**Implementare:**
+
+--Preluare datelor din pdf :
+
+--Preluarea mailurilor dupa preferinta utilizatorului:
+
 ***
 
 ## Modulul Testare . 
@@ -64,4 +81,5 @@
 
 **Fișa Cerintelor:**   http://students.info.uaic.ro/~georgiana.trofin/testare.html
 
+**Texte pentru testare:**
 ***
