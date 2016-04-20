@@ -36,6 +36,8 @@
 
 [UseCase && Stari](http://students.info.uaic.ro/~georgiana.trofin/diagramegui.html)
 
+[O prima versiune a interfetei noastre](http://students.info.uaic.ro/~georgiana.trofin/interfata.html)
+
 *** 
 
 ## Modulul Detection 
