@@ -34,9 +34,7 @@
 
 **Diagrame:** 
 
---UseCase:
-
---Clase:
+[UseCase && Clase](http://students.info.uaic.ro/~georgiana.trofin/diagramegui.html)
 
 *** 
 
