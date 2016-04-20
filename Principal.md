@@ -15,7 +15,7 @@
 
 **Diagrame:** 
 
-[Clase](http://students.info.uaic.ro/~georgiana.trofin/diagrameorganizare.html)
+[Clase && Activitate](http://students.info.uaic.ro/~georgiana.trofin/diagrameorganizare.html)
 
 ***
 
@@ -34,7 +34,7 @@
 
 **Diagrame:** 
 
-[UseCase && Stari](http://students.info.uaic.ro/~georgiana.trofin/diagramegui.html)
+[Clase && UseCase && Stari](http://students.info.uaic.ro/~georgiana.trofin/diagramegui.html)
 
 **Implementare:**
 
@@ -58,7 +58,7 @@
 
 **Diagrame:**
 
-[UseCase && Stări](http://students.info.uaic.ro/~georgiana.trofin/diagramedetection.html)
+[Clase && UseCase && Stări](http://students.info.uaic.ro/~georgiana.trofin/diagramedetection.html)
 
 **Implementare:**
 
