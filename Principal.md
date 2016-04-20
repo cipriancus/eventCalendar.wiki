@@ -56,9 +56,7 @@
 
 **Diagrame:**
 
---UseCase:
-
---Clase:
+[UseCase && Stări](http://students.info.uaic.ro/~georgiana.trofin/diagramedetection.html)
 
 **Implementare:**
 
