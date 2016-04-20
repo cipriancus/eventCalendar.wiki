@@ -36,6 +36,8 @@
 
 [UseCase && Stari](http://students.info.uaic.ro/~georgiana.trofin/diagramegui.html)
 
+**Implementare:**
+
 [O prima versiune a interfetei noastre](http://students.info.uaic.ro/~georgiana.trofin/interfata.html)
 
 *** 
@@ -60,7 +62,7 @@
 
 **Implementare:**
 
-Preluare datelor din pdf : 
+[Preluare datelor din pdf](https://github.com/cipriancus/eventCalendar/blob/master/pdfParser)
 
 [Preluarea mailurilor dupa preferinta utilizatorului](https://github.com/cipriancus/eventCalendar/blob/master/MailFetcher)
 
