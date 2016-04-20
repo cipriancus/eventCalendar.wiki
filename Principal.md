@@ -15,7 +15,7 @@
 
 **Diagrame:** 
 
---Clase:
+[Clase](http://students.info.uaic.ro/~georgiana.trofin/diagrameorganizare.html)
 
 ***
 
@@ -34,7 +34,7 @@
 
 **Diagrame:** 
 
-[UseCase && Clase](http://students.info.uaic.ro/~georgiana.trofin/diagramegui.html)
+[UseCase && Stari](http://students.info.uaic.ro/~georgiana.trofin/diagramegui.html)
 
 *** 
 
