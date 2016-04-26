@@ -40,6 +40,8 @@
 
 [O prima versiune a interfetei noastre](http://students.info.uaic.ro/~georgiana.trofin/interfata.html)
 
+**Repository separat**
+[Click aici](https://github.com/cipriancus/GUI)
 *** 
 
 ## Modulul Detection 
