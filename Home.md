@@ -3,12 +3,11 @@
 ### Your user-friendly calendar before you!
 
 ***
-Event Calendar este o aplicație desktop ce oferă posibilitatea utilizatorilor să-și administreze într-un mod eficient și facil timpul. Aceasta poate fi utilizată pentru planificarea sălilor, a orarului angajaților, a programului de lucru/timp liber ale unui utilizator individual ,etc.
-Pentru a crea un eveniment, utilizatorul îl poate configura singur, dar poate și să aleagă fișiere text pentru parsare sau să-și importe un mail în aplicație. Aceasta îl va parsa și va crea automat evenimentul.
+Event Calendar is a desktop application that allows its users to manage their time in an easy and efficent manner. It can be used to organize the schedule for the resources of an institution, for its employees or for the work/free time program of an individual user etc. In order to create an event, the user can manually configure it, but there is also the possibility to choose a text file for parsing or import a mail into the application. The latter will parse it and automatically create the event.
 
 ***
-### ![Developer icon](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTf8NudppWU834Yf-mHY0d8E_No-2_wo4c_ZsWAOhQnEzz3CkpBA) Pentru developeri
+### ![Developer icon](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTf8NudppWU834Yf-mHY0d8E_No-2_wo4c_ZsWAOhQnEzz3CkpBA) For developers
 ***
-**Aici vom posta pe parcurs contributia fiecaruia la proiect. Daca aveti ceva de postat pe pagina, contactati un membru al echipei de organizare.**
+**This is where we will post everybody's contribution to the project. If you have something to post on the page, please contact a member from the organisation module.**
 
-Aveti [aici](https://github.com/cipriancus/eventCalendar/wiki/Principal) progresul zilnic facut de module.
+You can see [here](https://github.com/cipriancus/eventCalendar/wiki/Principal) the daily progress made by each module.
