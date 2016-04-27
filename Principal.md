@@ -1,9 +1,9 @@
 # EVENT CALENDAR
 
 
-## Modulul Organizare
+## The Organisation Module
 
-**Echipa:**
+**The team:**
 
 * 	_Codrin-Ștefan Onuțu_
 * 	_Loredana-Elena Balan_
@@ -11,17 +11,17 @@
 * 	Georgiana –Elena Trofin
 * 	Lavinia-Maria Tiba
 
-**[Fișa Cerințelor](http://students.info.uaic.ro/~georgiana.trofin/organizare.html)**
+**[Requirements analysis](http://students.info.uaic.ro/~georgiana.trofin/organizare.html)**
 
-**Diagrame:** 
+**Diagrams:** 
 
-[Clase && Activitate](http://students.info.uaic.ro/~georgiana.trofin/diagrameorganizare.html)
+[Class && Activity](http://students.info.uaic.ro/~georgiana.trofin/diagrameorganizare.html)
 
 ***
 
-## Modulul GUI 
+## The GUI Module
 
-**Echipa:**
+**The team:**
 
 * 	_Loredana-Elena Balan_
 * 	_Ciprian-Gabriel Cușmuliuc_
@@ -30,23 +30,24 @@
 * 	Ilie-Andrei Grosu
 * 	Andrei-Paul Măgureanu
 
-**[Fișa Cerințelor](http://students.info.uaic.ro/~georgiana.trofin/gui.html)**
+**[Requirements analysis](http://students.info.uaic.ro/~georgiana.trofin/gui.html)**
 
-**Diagrame:** 
+**Diagrams:** 
 
-[Clase && UseCase && Stari](http://students.info.uaic.ro/~georgiana.trofin/diagramegui.html)
+[Class && UseCase && State](http://students.info.uaic.ro/~georgiana.trofin/diagramegui.html)
 
-**Implementare:**
+**Implementation:**
 
-[O prima versiune a interfetei noastre](http://students.info.uaic.ro/~georgiana.trofin/interfata.html)
+[The first version of the user interface](http://students.info.uaic.ro/~georgiana.trofin/interfata.html)
 
-**Repository separat**
-[Click aici](https://github.com/cipriancus/GUI)
+**Repository for the GUI module:**
+
+[Click here!](https://github.com/cipriancus/GUI)
 *** 
 
-## Modulul Detection 
+## The Detection Module
 
-**Echipa:**
+**The team:**
 
 * 	_Codrin-Ștefan Onuțu_
 * 	_Ștefan-Bogdan Cernescu_
@@ -56,23 +57,23 @@
 * 	Cosmin –Sebastian Popovici
 * 	Teofil-Cosmin Ursan
 
-**[Fișa Cerințelor](http://students.info.uaic.ro/~georgiana.trofin/detection.html)**
+**[Requirements analysis](http://students.info.uaic.ro/~georgiana.trofin/detection.html)**
 
-**Diagrame:**
+**Diagrams:**
 
-[Clase && UseCase && Stări](http://students.info.uaic.ro/~georgiana.trofin/diagramedetection.html)
+[Class && UseCase && State](http://students.info.uaic.ro/~georgiana.trofin/diagramedetection.html)
 
-**Implementare:**
+**Implementation:**
 
-[Preluare datelor din pdf](https://github.com/cipriancus/eventCalendar/blob/master/pdfParser)
+[Detect data from PDF](https://github.com/cipriancus/eventCalendar/blob/master/pdfParser)
 
-[Preluarea mailurilor dupa preferinta utilizatorului](https://github.com/cipriancus/eventCalendar/blob/master/MailFetcher)
+[Import e-mails](https://github.com/cipriancus/eventCalendar/blob/master/MailFetcher)
 
 ***
 
-## Modulul Testare 
+## The Testing Module
 
-**Echipa:**
+**The team:**
 
 * 	_Mihai Corciu_
 * 	_Cosmin-Andrei Cotoc_
@@ -81,7 +82,7 @@
 * 	Claudia-Mihaela Căpușneanu
 * 	Antonia-Luciana Bursuc
 
-**[Fișa Cerințelor](http://students.info.uaic.ro/~georgiana.trofin/testare.html)**
+**[Requirements analysis](http://students.info.uaic.ro/~georgiana.trofin/testare.html)**
 
-**Texte pentru testare:**
+**Texts to be tested:**
 ***
