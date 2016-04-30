@@ -10,4 +10,6 @@ Event Calendar is a desktop application that allows its users to manage their ti
 ***
 **This is where we will post everybody's contribution to the project. If you have something to post on the page, please contact a member from the organisation module.**
 
-You can see [here](https://github.com/cipriancus/eventCalendar/wiki/Principal) the daily progress made by each module.
+You can see [here](https://github.com/cipriancus/eventCalendar/wiki/Preliminaries) the preliminaries we made for the development of the app.
+
+**Make sure to check the [announcements](https://github.com/cipriancus/eventCalendar/wiki/Announcemets) page to monitor the progress of our application!**
